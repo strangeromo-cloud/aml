@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:00:18+00:00",
+  "updatedAt": "2026-12-11T11:54:10+00:00",
   "totalFetchers": 9,
   "successCount": 8,
   "failureCount": 1,
@@ -8,7 +8,7 @@
       "name": "FATF High-Risk & Other Monitored Jurisdictions",
       "url": "https://fiaumalta.org/country-statements/",
       "outputFile": "public/downloads/fatf-jurisdictions.xlsx",
-      "startedAt": "2026-12-10T10:58:21+00:00",
+      "startedAt": "2026-12-11T11:52:11+00:00",
       "sourceProvider": "FIAU 转载 FATF",
       "hashSchema": "fatf-list-v1",
       "changeDetection": "compared",
@@ -19,13 +19,13 @@
       "previousHash": "ad9d2575a691fc0b848a4caefa7d4cd4fc65588232d8a089a7cde66f4b5c23ec",
       "changed": false,
       "previousRecords": 21,
-      "finishedAt": "2026-12-10T10:58:28+00:00"
+      "finishedAt": "2026-12-11T11:52:17+00:00"
     },
     "ofac-country-programs": {
       "name": "OFAC Sanctions Programs by Country",
       "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information",
       "outputFile": "public/downloads/ofac-country-programs.xlsx",
-      "startedAt": "2026-12-10T10:58:28+00:00",
+      "startedAt": "2026-12-11T11:52:17+00:00",
       "status": "success",
       "records": 40,
       "contentHash": "0af814c73425724c5c55d1e4a29d4052574d50515cbd129a9623e98d26662b5b",
@@ -33,53 +33,53 @@
       "previousHash": "0af814c73425724c5c55d1e4a29d4052574d50515cbd129a9623e98d26662b5b",
       "changed": false,
       "previousRecords": 40,
-      "finishedAt": "2026-12-10T10:58:28+00:00"
+      "finishedAt": "2026-12-11T11:52:17+00:00"
     },
     "un-consolidated": {
       "name": "UN Security Council Consolidated Sanctions List",
       "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
       "outputFile": "public/downloads/un-consolidated.xlsx",
-      "startedAt": "2026-12-10T10:58:28+00:00",
+      "startedAt": "2026-12-11T11:52:17+00:00",
       "status": "success",
       "records": 1008,
-      "contentHash": "feb093c3527e06b365f4615410e6ef810b2f9cd93b9211fbe72ce198b1c84760",
-      "contentChangedAt": "2026-11-26T04:37:15+00:00",
+      "contentHash": "bb09b9e3b2a7cbed044d20b787eea859a3fb8f687c9d74a76a3b01dbead753c1",
+      "contentChangedAt": "2026-12-11T11:52:18+00:00",
       "previousHash": "feb093c3527e06b365f4615410e6ef810b2f9cd93b9211fbe72ce198b1c84760",
-      "changed": false,
+      "changed": true,
       "previousRecords": 1008,
-      "finishedAt": "2026-12-10T10:58:29+00:00"
+      "finishedAt": "2026-12-11T11:52:19+00:00"
     },
     "eu-consolidated": {
       "name": "EU Consolidated Financial Sanctions List",
       "url": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
       "outputFile": "public/downloads/eu-consolidated.xlsx",
-      "startedAt": "2026-12-10T10:58:29+00:00",
+      "startedAt": "2026-12-11T11:52:19+00:00",
       "status": "success",
       "records": 6443,
-      "contentHash": "06e8258b9d102f53d326d86f6dda59a0cf580200ce127fe3481f166c4db6dc89",
-      "contentChangedAt": "2026-12-10T10:58:48+00:00",
-      "previousHash": "74b14af169d54bbfed29850714281334cccac53f1bcb1ee94aacc10a360f53f2",
+      "contentHash": "ff9ec3672d1bcd1b2de030fce6bd587163eb798b7b30c65b87eb75608f0db9d5",
+      "contentChangedAt": "2026-12-11T11:52:43+00:00",
+      "previousHash": "06e8258b9d102f53d326d86f6dda59a0cf580200ce127fe3481f166c4db6dc89",
       "changed": true,
-      "previousRecords": 6447,
-      "finishedAt": "2026-12-10T10:58:52+00:00"
+      "previousRecords": 6443,
+      "finishedAt": "2026-12-11T11:52:46+00:00"
     },
     "basel-aml-index": {
       "name": "Basel AML Index",
       "url": "https://index.baselgovernance.org/ranking",
       "outputFile": "public/downloads/basel-aml-index.xlsx",
-      "startedAt": "2026-12-10T10:58:52+00:00",
+      "startedAt": "2026-12-11T11:52:46+00:00",
       "status": "error",
       "error": "FetchError: Timeout rendering https://index.baselgovernance.org/ranking: Page.wait_for_selector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator(\"table tbody tr\") to be visible\n",
       "contentHash": "c1d52628b54ded1222d46909ceb910fe9882da7d33f491282cc590cb113d9044",
       "contentChangedAt": "2026-08-17T06:46:28Z",
       "changed": false,
-      "finishedAt": "2026-12-10T10:59:55+00:00"
+      "finishedAt": "2026-12-11T11:53:48+00:00"
     },
     "ti-cpi": {
       "name": "Transparency International CPI",
       "url": "https://images.transparencycdn.org/images/CPI2025_Results.xlsx",
       "outputFile": "public/downloads/ti-cpi.xlsx",
-      "startedAt": "2026-12-10T10:59:55+00:00",
+      "startedAt": "2026-12-11T11:53:48+00:00",
       "status": "success",
       "records": 182,
       "contentHash": "68cc69d33d298dedd4bc755c0f600752daf6f7b75ea64ec482efcc6b0e917b66",
@@ -87,13 +87,13 @@
       "previousHash": "68cc69d33d298dedd4bc755c0f600752daf6f7b75ea64ec482efcc6b0e917b66",
       "changed": false,
       "previousRecords": 182,
-      "finishedAt": "2026-12-10T11:00:09+00:00"
+      "finishedAt": "2026-12-11T11:54:02+00:00"
     },
     "wjp-rule-of-law": {
       "name": "WJP Rule of Law Index",
       "url": "https://worldjusticeproject.org/rule-of-law-index/data/2026.csv",
       "outputFile": "public/downloads/wjp-rule-of-law.xlsx",
-      "startedAt": "2026-12-10T11:00:09+00:00",
+      "startedAt": "2026-12-11T11:54:02+00:00",
       "status": "success",
       "records": 143,
       "contentHash": "fc28c128998f7c17113dd360d4dc317f90c7e5e2ef971efe36e044189aa2a3ce",
@@ -101,13 +101,13 @@
       "previousHash": "fc28c128998f7c17113dd360d4dc317f90c7e5e2ef971efe36e044189aa2a3ce",
       "changed": false,
       "previousRecords": 143,
-      "finishedAt": "2026-12-10T11:00:09+00:00"
+      "finishedAt": "2026-12-11T11:54:02+00:00"
     },
     "tjn-fsi": {
       "name": "Tax Justice Network Financial Secrecy Index",
       "url": "https://fsi.taxjustice.net/full-list/",
       "outputFile": "public/downloads/tjn-fsi.xlsx",
-      "startedAt": "2026-12-10T11:00:09+00:00",
+      "startedAt": "2026-12-11T11:54:02+00:00",
       "status": "success",
       "records": 141,
       "contentHash": "4416d4c605fbdc85641bcd0d1ff8143c978865382d05ef8376b4dbdb01cd0629",
@@ -115,13 +115,13 @@
       "previousHash": "4416d4c605fbdc85641bcd0d1ff8143c978865382d05ef8376b4dbdb01cd0629",
       "changed": false,
       "previousRecords": 141,
-      "finishedAt": "2026-12-10T11:00:17+00:00"
+      "finishedAt": "2026-12-11T11:54:10+00:00"
     },
     "eu-offshore-centres": {
       "name": "EU / Eurostat List of Offshore Financial Centres",
       "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:List_of_offshore_financial_centres",
       "outputFile": "public/downloads/eu-offshore-centres.xlsx",
-      "startedAt": "2026-12-10T11:00:17+00:00",
+      "startedAt": "2026-12-11T11:54:10+00:00",
       "status": "success",
       "records": 40,
       "contentHash": "78861d248b3a289072a58c32fa54e4c952f9bf14506a45233bbbd34afea89c9c",
@@ -129,7 +129,7 @@
       "previousHash": "78861d248b3a289072a58c32fa54e4c952f9bf14506a45233bbbd34afea89c9c",
       "changed": false,
       "previousRecords": 40,
-      "finishedAt": "2026-12-10T11:00:18+00:00"
+      "finishedAt": "2026-12-11T11:54:10+00:00"
     }
   }
 }
